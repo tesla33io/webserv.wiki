@@ -33,9 +33,9 @@
 | CGI file access                                                                                | ❕ TODO |
 | Make default testing/eval configs                                                              | ❕ TODO |
 | [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ❕ TODO |
-| Redirection                                                                                    | ❕ TODO |
-| Directory listing                                                                              | ❕ TODO |
-| Max body size check                                                                            | ❕ TODO |
+| Redirection                                                                                    | ✅ Done |
+| Directory listing                                                                              | ✅ Done |
+| Max body size check                                                                            | ✅ Done |
 ---
 
 ### 💡 Ideas
