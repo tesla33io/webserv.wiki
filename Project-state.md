@@ -10,36 +10,32 @@
 | Client disconnection                                                                           | ✅ Done |
 | Accurate HTTP response status codes                                                            | ✅ Done |
 | Default error pages                                                                            | ✅ Done |
-| Error pages from config                                                                        | ❕ TODO |
+| Error pages from config                                                                        | ✅ Done |
 | Serve a fully static website                                                                   | ✅ Done |
 | File upload                                                                                    | 🚧 WIP  |
 | Request timeout (prevent hanging indefinitely)                                                 | ✅ Done |
 | Web-browser tests (Chrome, Firefox, Safari)                                                    | ❕ TODO |
-| Request headers handling (like **nginx**)                                                      | ❕ TODO |
+| Request headers handling (like **nginx**)                                                      | 🚧 WIP  |
 | Default config file path                                                                       | ✅ Done |
 | Multiple servers per config                                                                    | ✅ Done |
 | `GET` requests                                                                                 | ✅ Done |
-| `POST` requests                                                                                | ❕ TODO |
-| `DELETE` requests                                                                              | ❕ TODO |
+| `POST` requests                                                                                | ✅ Done |
+| `DELETE` requests                                                                              | ✅ Done |
 | **Chunked** requests                                                                           | ✅ Done |
 | **Chunked** responses                                                                          | 🚧 WIP  |
-| `Connection: keep-alive`                                                                       | 🚧 WIP  |
+| `Connection: keep-alive`                                                                       | ✅ Done |
 | Config file parsing                                                                            | ✅ Done |
 | Execution of CGI                                                                               | ✅ Done |
 | **env** setup for CGI                                                                          | ✅ Done |
 | CGI-request handling                                                                           | ✅ Done |
 | CGI-response generation                                                                        | ✅ Done |
 | CGI-response chunking                                                                          | ❕ TODO |
-| CGI file access                                                                                | ❕ TODO |
-| Make default testing/eval configs                                                              | ❕ TODO |
+| Make default testing/eval configs                                                              | 🚧 WIP  |
 | [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ❕ TODO |
 | Redirection                                                                                    | ✅ Done |
 | Directory listing                                                                              | ✅ Done |
 | Max body size check                                                                            | ✅ Done |
+| Double check all response codes                                                                | 🚧 WIP  |
+| Handle CGI-I/O through `epoll`                                                                 | ✅ Done |
 ---
 
-### 💡 Ideas
-
-| Idea                           | Status |
-| ------------------------------ | ------ |
-| Handle CGI-I/O through `epoll` | ❕ TODO |
