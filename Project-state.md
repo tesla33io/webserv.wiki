@@ -37,6 +37,6 @@
 | Max body size check                                                                            | ✅ Done |
 | Double check all response codes                                                                | 🚧 WIP  |
 | Handle CGI-I/O through `epoll`                                                                 | ✅ Done |
-| Handle error codes of CGI-process                                                              | 🚧 WIP  |
+| Handle error codes of CGI-process                                                              | ✅ Done |
 ---
 
