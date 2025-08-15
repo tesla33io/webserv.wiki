@@ -12,7 +12,7 @@
 | Default error pages                                                                            | ✅ Done |
 | Error pages from config                                                                        | ✅ Done |
 | Serve a fully static website                                                                   | ✅ Done |
-| File upload                                                                                    | 🚧 WIP  |
+| File upload                                                                                    | ✅ Done |
 | Request timeout (prevent hanging indefinitely)                                                 | ✅ Done |
 | Web-browser tests (Chrome, Firefox, Safari)                                                    | ❕ TODO |
 | Request headers handling (like **nginx**)                                                      | 🚧 WIP  |
@@ -38,5 +38,6 @@
 | Double check all response codes                                                                | 🚧 WIP  |
 | Handle CGI-I/O through `epoll`                                                                 | ✅ Done |
 | Handle error codes of CGI-process                                                              | ✅ Done |
+| Multiple CGIs (two)                                                                            | 🚧 WIP  |
 ---
 
