@@ -38,7 +38,7 @@
 | Double check all response codes                                                                | 🚧 WIP  |
 | Handle CGI-I/O through `epoll`                                                                 | ✅ Done |
 | Handle error codes of CGI-process                                                              | ✅ Done |
-| Multiple CGIs (two)                                                                            | 🚧 WIP  |
+| Multiple CGIs (two)                                                                            | ✅ Done |
 | Close connection after `send` failed                                                           | ❕ TODO |
 | IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
 | Parse the headers before reading body                                                          | ❕ TODO |
