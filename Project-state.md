@@ -39,5 +39,10 @@
 | Handle CGI-I/O through `epoll`                                                                 | ✅ Done |
 | Handle error codes of CGI-process                                                              | ✅ Done |
 | Multiple CGIs (two)                                                                            | 🚧 WIP  |
+| Close connection after `send` failed                                                           | ❕ TODO |
+| IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
+| Parse the headers before reading body                                                          | ❕ TODO |
+| 502 and 504 Gateway error timeout                                                              | ❕ TODO |
+| Memory leaks                                                                                   | ❕ TODO |
 ---
 
