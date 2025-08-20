@@ -42,7 +42,7 @@
 | Close connection after `send` failed                                                           | ❕ TODO |
 | IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
 | Parse the headers before reading body                                                          | ❕ TODO |
-| 502 and 504 Gateway error timeout                                                              | ❕ TODO |
+| 502 and 504 Gateway error timeout                                                              | ✅ Done |
 | Memory leaks                                                                                   | ❕ TODO |
 ---
 
