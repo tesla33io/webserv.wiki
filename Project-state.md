@@ -45,5 +45,7 @@
 | Web-browser tests (Chrome, Firefox, Safari)                                                    | ❕ TODO |
 | CGI-response chunking                                                                          | ❕ TODO |
 | [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ❕ TODO |
+| Fix the Content Too Large handling                                                             | ❕ TODO |
+| Remove double header checks                                                                    | ❕ TODO |
 ---
 
