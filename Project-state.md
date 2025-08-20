@@ -36,12 +36,12 @@
 | Request headers handling (like **nginx**)                                                      | ✅ Done |
 | Parse the headers before reading body                                                          | ✅ Done |
 | Double check all response codes                                                                | ✅ Done |
+| Memory leaks                                                                                   | ✅ Done |
 | Make default testing/eval configs                                                              | 🚧 WIP  |
 | Test wrong chunk size                                                                          | ❕ TODO |
 | [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ❕ TODO |
 | Close connection after `send` failed                                                           | ❕ TODO |
 | IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
-| Memory leaks                                                                                   | ❕ TODO |
 | Check response status code (>=100) when sending it back to client                              | ❕ TODO |
 | Fix the Content Too Large handling                                                             | ❕ TODO |
 | Remove double header checks                                                                    | ❕ TODO |
