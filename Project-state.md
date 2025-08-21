@@ -4,7 +4,6 @@
 | Task                                                                                           | Status  |
 | ---------------------------------------------------------------------------------------------- | ------- |
 | Test wrong chunk size                                                                          | ❕ TODO |
-| Close connection after `send` failed                                                           | ❕ TODO |
 | IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
 | Fix the Content Too Large handling                                                             | ❕ TODO |
 | Remove double header checks                                                                    | ❕ TODO |
@@ -57,6 +56,7 @@
 | Double check all response codes                                                                | ✅ Done |
 | Memory leaks                                                                                   | ✅ Done |
 | Logger level implementation                                                                    | ✅ Done |
+| Close connection after `send` failed                                                           | ✅ Done |
 
 
 
