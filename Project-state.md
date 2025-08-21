@@ -45,13 +45,13 @@
 | ---------------------------------------------------------------------------------------------- | ------- |
 | Make default testing/eval configs                                                              | 🚧 WIP  |
 | Check response status code (>=100) when sending it back to client                              | 🚧 WIP  |
+| [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | 🚧 WIP  |
 
 ---
 
 | Task                                                                                           | Status  |
 | ---------------------------------------------------------------------------------------------- | ------- |
 | Test wrong chunk size                                                                          | ❕ TODO |
-| [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ❕ TODO |
 | Close connection after `send` failed                                                           | ❕ TODO |
 | IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
 | Fix the Content Too Large handling                                                             | ❕ TODO |
