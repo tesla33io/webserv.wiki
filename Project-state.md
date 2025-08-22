@@ -13,7 +13,6 @@
 | Task                                                                                           | Status  |
 | ---------------------------------------------------------------------------------------------- | ------- |
 | Make default testing/eval configs                                                              | 🚧 WIP  |
-| Check response status code (>=100) when sending it back to client                              | 🚧 WIP  |
 | [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | 🚧 WIP  |
 
 ---
