@@ -1,22 +1,5 @@
 ## 📋 Tasks List
 
-
-| Task                                                                                           | Status  |
-| ---------------------------------------------------------------------------------------------- | ------- |
-| Test wrong chunk size                                                                          | ❕ TODO |
-| IP things (0.0.0.0 and 127.0.0.1)                                                              | ❕ TODO |
-| Fix the Content Too Large handling                                                             | ❕ TODO |
-| Remove double header checks                                                                    | ❕ TODO |
-
----
-
-| Task                                                                                           | Status  |
-| ---------------------------------------------------------------------------------------------- | ------- |
-| Make default testing/eval configs                                                              | 🚧 WIP  |
-| [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | 🚧 WIP  |
-
----
-
 | Task                                                                                           | Status  |
 | ---------------------------------------------------------------------------------------------- | ------- |
 | Cmd line arguments parsing                                                                     | ✅ Done |
@@ -56,6 +39,8 @@
 | Memory leaks                                                                                   | ✅ Done |
 | Logger level implementation                                                                    | ✅ Done |
 | Close connection after `send` failed                                                           | ✅ Done |
-
-
-
+| Test wrong chunk size                                                                          | ✅ Done |
+| Fix the Content Too Large handling                                                             | ✅ Done |
+| Remove double header checks                                                                    | ✅ Done |
+| Make default testing/eval configs                                                              | ✅ Done |
+| [`Siege`](https://github.com/JoeDog/siege)/[`locust`](https://locust.io/) testing/benchmarking | ✅ Done |
